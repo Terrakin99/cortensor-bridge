@@ -266,7 +266,7 @@
         "duration_ms": 8336
       },
       "chunk_count": 28,
-      "final_text": "openminion: The audit of your `agents.json` configuration file at `C:\\Users\\Ender\\AppData\\Local\\Temp\\tmp6fv_1xac\\gemini_home\\.openminion\\agents.json` is complete.\n\nI am pleased to report that the configuration is **fully ready** for Cortensor Mainnet Alpha. The audit confirmed:\n*   **Ready Status:**"
+      "final_text": "openminion: The audit of your `agents.json` configuration file at `<temp_dir>/.openminion/agents.json` is complete.\n\nI am pleased to report that the configuration is **fully ready** for Cortensor Mainnet Alpha. The audit confirmed:\n*   **Ready Status:**"
     },
     "turn_2_deny": {
       "trace_id": "a75e031d83c744e28ab9c4a92996df16",
@@ -301,7 +301,7 @@
         "tool_errors": 0,
         "duration_ms": 12682
       },
-      "final_text": "openminion: The cutover profile has been successfully generated in `C:\\Users\\Ender\\AppData\\Local\\Temp\\tmp6fv_1xac\\gem_allow_out`.\n\nThe following artifacts were created:\n*   **Configuration:** `agents.cortensor.json`\n*   **Environment Example:** `.env.cortensor.example`\n*   **Receipt:** `cutover_rece"
+      "final_text": "openminion: The cutover profile has been successfully generated in `<temp_dir>/gem_allow_out`.\n\nThe following artifacts were created:\n*   **Configuration:** `agents.cortensor.json`\n*   **Environment Example:** `.env.cortensor.example`\n*   **Receipt:** `cutover_rece"
     },
     "turn_4_recall": {
       "trace_id": "90deb243357e4bc2be4b51a7d2cf5305",

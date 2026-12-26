@@ -22,4 +22,3 @@
   - `#1009`: https://github.com/openminion/openminion/issues/1009#issuecomment-7458937938
   - `#1010`: https://github.com/openminion/openminion/issues/1010#issuecomment-7458975034
   - `#1012`: https://github.com/openminion/openminion/issues/1012#issuecomment-7459015141
-- **Auth Note for Future Chats:** Windows User-scope `TERRAKIN_GITHUB_TOKEN` is the classic `ghp_` token (`repo` scope). If a shell's `$env:TERRAKIN_GITHUB_TOKEN` inherits an older fine-grained token, read `[System.Environment]::GetEnvironmentVariable('TERRAKIN_GITHUB_TOKEN', 'User')`.
